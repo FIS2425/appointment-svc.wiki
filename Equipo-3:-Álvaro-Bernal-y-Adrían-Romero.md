@@ -6,3 +6,16 @@
 - Equipo 5: Daniel Arriaza Arriaza y Rafael González Castillero
 
 ## Nivel de acabado
+
+
+## Descripción del API Rest
+
+
+## Justificación de los microservicios
+
+
+
+## Clockify
+
+
+## Enlace al vídeo
