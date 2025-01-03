@@ -75,7 +75,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 
 ## Justificación de los microservicios
 
-#### Microservicio Básico
+### Microservicio Básico
 
 | Criterio                          | Cumplido | Evidencia                                                                                                            |
 | --------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- |
@@ -92,7 +92,8 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | Docker                            | [ x ]    | [Imagen](https://hub.docker.com/repository/docker/cloudmedix/appointment/general)                                    |
 | Pruebas de componente             | [ x ]    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) |
 | Pruebas de integración con la BDD | [ x ]    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) 
-#### Microservicio Avanzado
+
+### Microservicio Avanzado
 
 | Característica                              | Cumplido | Evidencia                                                                                                                                               |
 | ------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -106,7 +107,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | Serverless adicional                        | [ ]      |                                                                                                                                                         |
 | Gestión de capacidad (throttling, toggles)  | [ ]      |                                                                                                                                                         |
 
-#### Aplicación Básica 
+### Aplicación Básica 
 
 | Criterio                                                   | Cumplido | Evidencia |
 | ---------------------------------------------------------- | -------- | --------- |
@@ -119,7 +120,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | Customer Agreement documentado                             | [ ]      |           |
 | Presentación de 30 minutos                                 | [ ]      |           |
 
-### Aplicación Avanzadas
+### Aplicación Avanzada
 
 | Característica                              | Cumplido | Evidencia |
 | ------------------------------------------- | -------- | --------- |
@@ -129,7 +130,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | 3+ características de aplicación avanzada   | [ ]      |           |
 |                                             |          |           |
 
-##### Hasta 5 puntos
+### Hasta 5 puntos
 
 | Criterio                                             | Cumplido | Evidencia            |
 | ---------------------------------------------------- | -------- | -------------------- |
@@ -139,14 +140,14 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | Vídeo del microservicio o app funcionando            | [x]      | Enlace al vídeo      |
 | Presentación de 30 minutos por grupo                 | [x]      | Enlace al pdf        |
 
-##### Hasta 7 puntos
+### Hasta 7 puntos
 
 | Criterio                                                               | Cumplido | Evidencia            |
 | ---------------------------------------------------------------------- | -------- | -------------------- |
 | Aplicación básica                                                      | [ x ]    | Mostrado previamente |
 | 3 Microservicio avanzado                                               | [x]      | Mostrado previamente |
 
-##### Hasta 9 puntos
+### Hasta 9 puntos
 
 | Criterio                                                    | Cumplido | Evidencia                                                                                                            |
 | ----------------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- |
@@ -155,7 +156,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | 5 Microservicio avanzado                                    | [x]      | Mostrado previamente                                                                                                 |
 | 3 Aplicación avanzada                                       | [x]      | Mostrado previamente                                                                                                 |
 
-##### Hasta 10 puntos
+### Hasta 10 puntos
 
 | Criterio                 | Cumplido | Evidencia            |
 | ------------------------ | -------- | -------------------- |
