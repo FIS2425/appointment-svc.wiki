@@ -21,10 +21,6 @@ El **API REST de Appointment Service** está diseñado para gestionar citas méd
 
 2. **`POST /appointments`**  
    **Función:** Crear una nueva cita con detalles especificados. 
-   **Características avanzadas (opcional):**  
-   - [ ] Uso de circuit breakers para gestionar fallos en la consulta de la base de datos.  
-   - [ ] Integración con colas para manejo de solicitudes en alta concurrencia.
-   - [ ] Cache para evitar múltiples consultas a la base de datos.
 
 3. **`GET /appointments/available`**  
    **Función:** Consultar horarios disponibles para un médico en una fecha específica. 
@@ -44,13 +40,40 @@ El **API REST de Appointment Service** está diseñado para gestionar citas méd
 7. **`GET /appointments/{id}/weather`**  
    **Función:** Obtener el pronóstico del clima para la fecha y ubicación de una cita específica.  
    **Características avanzadas (opcional):**  
-   - [x] Comunicación con API externas para datos meteorológicos.  
+   - [x] Comunicación con API externas para datos meteorológicos. 
+   - [x] Uso de circuit breakers para gestionar fallos en la conexión con la API externa.  
+   - [x] Cache para evitar múltiples consultas a la api externa (y así minimizar el número de peticiones duplicadas)
 
 8. **`GET /appointments/patient/{patientId}`**  
    **Función:** Listar todas las citas de un paciente específico.   
 
-## Justificación de los microservicios
+### Workshifts
+El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabajo. Permite programar, asignar y modificar turnos de empleados.
 
+#### Endpoints principales
+
+1. **`GET /workshifts`**  
+   **Función:** Obtener una lista de todos los turnos de trabajo registrados.  
+
+2. **`POST /workshifts`**  
+   **Función:** Crear un nuevo turno de trabajo con detalles específicos.  
+
+3. **`POST /workshifts/week`**  
+   **Función:** Programar turnos de trabajo para una semana completa.  
+
+4. **`GET /workshifts/{id}`**  
+   **Función:** Obtener los detalles de un turno de trabajo específico por ID.  
+
+5. **`PUT /workshifts/{id}`**  
+   **Función:** Actualizar un turno de trabajo específico por ID.  
+
+6. **`DELETE /workshifts/{id}`**  
+   **Función:** Eliminar un turno de trabajo específico por ID.  
+
+7. **`GET /workshifts/doctor/{doctorId}`**  
+   **Función:** Obtener todos los turnos de trabajo asignados a un médico específico por su ID.   
+
+## Justificación de los microservicios
 
 
 ## Clockify
