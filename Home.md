@@ -14,7 +14,7 @@ El proyecto CloudMedix se basa en una arquitectura de microservicios bien defini
 | Patient Service                | 3006   | Servicio de gestión de datos de pacientes.                  | María García y Manuel Sánchez |
 | Staff Service                  | 3007   | Servicio de gestión de datos de personal.                   | Carlos Baquero y Aitor Rodríguez       
 | Clinic Service                 | 3003   | Servicio de gestión de información de clínicas.             | María García y Manuel Sánchez
-| Event Logger                   | 3009   | Servicio de registro de eventos del sistema.                |  Antonio Rodríguez y Álvaro González
+| Event Logger                   |   | Servicio de registro de eventos del sistema.                |  Antonio Rodríguez y Álvaro González
 | **Work Shift Service**             | **3011**   | **Servicio de gestión de turnos laborales del personal.**       | **Álvaro Bernal y Adrián Romero** [Enlace al microservicio](https://github.com/FIS2425/workshift-svc)          
 | **Appointment Service**            | **3012**   | **Servicio de programación de citas médicas.**                  | **Álvaro Bernal y Adrián Romero** [Enlace al microservicio](https://github.com/FIS2425/appointment-svc)           |
 
