@@ -6,6 +6,12 @@
 - Equipo 5: Daniel Arriaza Arriaza y Rafael González Castillero
 
 ## Nivel de acabado
+| Categoria | Nivel de Acabado |    1-10   |
+| --------- | ---------------- | --------- |
+| Microservicio Individual (Auth + Logger) | Avanzado | 10 |
+| Aplicación Completa | Avanzado | 10 |
+
+En concreto, por el esfuerzo realizado y por la ayuda prestada al resto del equipo considero que mis compañeros Adrián Romero Flores y Antonio Rodríguez Ruíz deberían ser puntuados con la mejor nota posible.
 
 ## Descripción de la aplicación
 
