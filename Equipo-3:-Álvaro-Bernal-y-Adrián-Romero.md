@@ -137,7 +137,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 | CA de la aplicación                                  | ✅    | [Customer Agreement](https://github.com/FIS2425/docs/wik)      |
 | Doc de Resumen del microservicio                     | ✅    | [Wiki](https://github.com/FIS2425/appointment-svc/wiki)         |
 | Vídeo del microservicio o app funcionando            |          |           |
-| Presentación                                         |          |           |
+| Presentación                                         | ✅         | [Presentacion](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit?utm_content=DAGbb5Fw5jU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
 
 ### Hasta 7 puntos
 
