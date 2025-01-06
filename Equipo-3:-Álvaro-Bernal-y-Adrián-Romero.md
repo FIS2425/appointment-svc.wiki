@@ -79,31 +79,31 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 
 | Criterio                          | Cumplido | Evidencia                                                                                                            |
 | --------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- |
-| API REST: GET, POST, PUT y DELETE | [x]      | [API](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
-| Autenticación                     | [x]      | [Middleware](https://github.com/FIS2425/appointment-svc/blob/main/src/middleware/verifyAuth.js)                      |
-| Frontend                          | [x]      | Captura de una vista                                                                                                 |
-| Desplegado y accesible            | [x]      | URL                                                                                                                  |
-| Versionado                        | [ x ]    | [API doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                         |
-| Documentación de la API           | [ x ]    | [Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
-| MongoDB                           | [ x ]    | [Conexión](https://github.com/FIS2425/appointment-svc/blob/main/src/config/index.js)                                 |
-| Validación de los datos           | [ x ]    | [Validación](https://github.com/FIS2425/appointment-svc/blob/main/src/utils/validation.js)                           |
-| GitFlow                           | [ x ]    | [Github](https://github.com/FIS2425/appointment-svc)                                                                 |
-| Github Actions                    | [ x ]    | [Actions](https://github.com/FIS2425/appointment-svc/actions/workflows/test.yml)                                     |
-| Docker                            | [ x ]    | [Imagen](https://hub.docker.com/repository/docker/cloudmedix/appointment/general)                                    |
-| Pruebas de componente             | [ x ]    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) |
-| Pruebas de integración con la BDD | [ x ]    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) 
+| API REST: GET, POST, PUT y DELETE | ✅      | [API](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
+| Autenticación                     | ✅      | [Middleware](https://github.com/FIS2425/appointment-svc/blob/main/src/middleware/verifyAuth.js)                      |
+| Frontend                          | ✅      | Captura de una vista                                                                                                 |
+| Desplegado y accesible            | ✅      | [Enlace](https://cloudmedix.netlify.app)                                                                                                                  |
+| Versionado                        | ✅    | [API doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                         |
+| Documentación de la API           | ✅    | [Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
+| MongoDB                           | ✅    | [Conexión](https://github.com/FIS2425/appointment-svc/blob/main/src/config/index.js)                                 |
+| Validación de los datos           | ✅    | [Validación](https://github.com/FIS2425/appointment-svc/blob/main/src/utils/validation.js)                           |
+| GitFlow                           | ✅    | [Github](https://github.com/FIS2425/appointment-svc)                                                                 |
+| Github Actions                    | ✅    | [Actions](https://github.com/FIS2425/appointment-svc/actions/workflows/test.yml)                                     |
+| Docker                            | ✅   | [Imagen](https://hub.docker.com/repository/docker/cloudmedix/appointment/general)                                    |
+| Pruebas de componente             | ✅    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) |
+| Pruebas de integración con la BDD | ✅    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) 
 
 ### Microservicio Avanzado
 
 | Característica                              | Cumplido | Evidencia                                                                                                                                               |
 | ------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Frontend con rutas y navegación             | [x]      | Captura de una vista                                                                                                                                    |
+| Frontend con rutas y navegación             | ✅      | Captura de una vista                                                                                                                                    |
 | Pruebas en interfaz de usuario              | [ ]      |                                                                                                                                                         |
-| Materialized view para otros microservicios | [x]      | [Appointments-Workshifts](https://github.com/FIS2425/appointment-svc/blob/main/src/config/workshiftSync.js)                                             |
-| Cachés u optimización de acceso a datos     | [x]      | [Caché](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/utils/weather.js#L56)                              |
-| Consumo de API externa                      | [x]      | [OpenWeather API](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/utils/weather.js#L26)                    |
-| Autenticación JWT                           | [x]      | [Middleware](https://github.com/FIS2425/appointment-svc/blob/main/src/middleware/verifyAuth.js)                                                         |
-| Circuit breaker                             | [x]      | [CircuitBreaker](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/controllers/appointmentController.js#L24) |
+| Materialized view para otros microservicios | ✅      | [Appointments-Workshifts](https://github.com/FIS2425/appointment-svc/blob/main/src/config/workshiftSync.js)                                             |
+| Cachés u optimización de acceso a datos     | ✅      | [Caché](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/utils/weather.js#L56)                              |
+| Consumo de API externa                      | ✅      | [OpenWeather API](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/utils/weather.js#L26)                    |
+| Autenticación JWT                           | ✅      | [Middleware](https://github.com/FIS2425/appointment-svc/blob/main/src/middleware/verifyAuth.js)                                                         |
+| Circuit breaker                             | ✅      | [CircuitBreaker](https://github.com/FIS2425/appointment-svc/blob/ef4ad1eb18a74f4369c3e6df591d8baa381258a1/src/controllers/appointmentController.js#L24) |
 | Serverless adicional                        | [ ]      |                                                                                                                                                         |
 | Gestión de capacidad (throttling, toggles)  | [ ]      |                                                                                                                                                         |
 
@@ -111,58 +111,52 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 
 | Criterio                                                   | Cumplido | Evidencia |
 | ---------------------------------------------------------- | -------- | --------- |
-| Integración completa entre microservicios                  | [ ]      |           |
-| Frontend común que integre los frontends de microservicios | [ ]      |           |
-| Pruebas de integración entre microservicios en CI/CD       | [ ]      |           |
-| Uso de un API Gateway avanzado                             | [ ]      |           |
-| Sistema de comunicación asíncrona                          | [ ]      |           |
-| Mecanismo de deshacer transacciones distribuidas           | [ ]      |           |
-| Customer Agreement documentado                             | [ ]      |           |
-| Presentación de 30 minutos                                 | [ ]      |           |
+| Integración completa entre microservicios                  | ✅      |           |
+
 
 ### Aplicación Avanzada
 
-| Característica                              | Cumplido | Evidencia |
-| ------------------------------------------- | -------- | --------- |
-| Análisis de capacidad en Customer Agreement | [ ]      |           |
-| Estudio de costes para cada plan            | [ ]      |           |
-| Documentación de API con Swagger (OpenAPI)  | [ ]      |           |
-| 3+ características de aplicación avanzada   | [ ]      |           |
-|                                             |          |           |
+| Criterio                                     | Cumplido | Evidencia |
+|---------------------------------------------|----------|-----------|
+| Frontend común que integre los frontends de microservicios | ✅      |      [Frontend](https://github.com/FIS2425/frontend)     |
+| Pruebas de integración entre microservicios en CI/CD |       |           |
+| Uso de un API Gateway avanzado              | ✅      |     [API Gateway](https://github.com/FIS2425/api-gateway)      |
+| Sistema de comunicación asíncrona           | ✅      |     E.j [Logger](https://github.com/FIS2425/logger-svc)      |
+| Mecanismo de deshacer transacciones distribuidas | ✅     |     E.j [Creacion de staff con usuario](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L76-L117)        |
 
 ### Hasta 5 puntos
 
-| Criterio                                             | Cumplido | Evidencia            |
-| ---------------------------------------------------- | -------- | -------------------- |
-| Microservicio mínimo                                 | [x]      | Mostrado previamente |
-| CA de la aplicación con > 2 planes y con API externa | [x]      | Enlace               |
-| Doc de Resumen del microservicio                     | [x]      | Contenido en la wiki |
-| Vídeo del microservicio o app funcionando            | [x]      | Enlace al vídeo      |
-| Presentación de 30 minutos por grupo                 | [x]      | Enlace al pdf        |
+| Criterio                                             | Cumplido | Evidencia |
+| ---------------------------------------------------- | -------- | --------- |
+| Microservicio básico                                 | ✅    |  [Microservicio básico](https://github.com/FIS2425/appointment-svc)         |
+| CA de la aplicación                                  | ✅    | [Customer Agreement](https://github.com/FIS2425/docs/wik)      |
+| Doc de Resumen del microservicio                     | ✅    | [Wiki](https://github.com/FIS2425/appointment-svc/wiki)         |
+| Vídeo del microservicio o app funcionando            |          |           |
+| Presentación                                         |          |           |
 
 ### Hasta 7 puntos
 
 | Criterio                                                               | Cumplido | Evidencia            |
 | ---------------------------------------------------------------------- | -------- | -------------------- |
-| Aplicación básica                                                      | [ x ]    | Mostrado previamente |
-| 3 Microservicio avanzado                                               | [x]      | Mostrado previamente |
+| Aplicación básica                                                      | ✅    | Mostrado previamente |
+| 3 Microservicio avanzado                                               | ✅      | Mostrado previamente |
 
 ### Hasta 9 puntos
 
 | Criterio                                                    | Cumplido | Evidencia                                                                                                            |
 | ----------------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- |
-| 20 pruebas implementadas (escenarios positivos y negativos) | [x]      | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) |
-| API-REST con OpenAPI                                        | [x]      | [Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
-| 5 Microservicio avanzado                                    | [x]      | Mostrado previamente                                                                                                 |
-| 3 Aplicación avanzada                                       | [x]      | Mostrado previamente                                                                                                 |
+| 20 pruebas implementadas (escenarios positivos y negativos) | ✅      | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) |
+| API-REST con OpenAPI                                        | ✅      | [Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
+| 5 Microservicio avanzado                                    | ✅      | Mostrado previamente                                                                                                 |
+| 3 Aplicación avanzada                                       | ✅      | Mostrado previamente                                                                                                 |
 
 ### Hasta 10 puntos
 
 | Criterio                 | Cumplido | Evidencia            |
 | ------------------------ | -------- | -------------------- |
-| Feature toggles          | [ ]      |                      |
-| 6 Microservicio avanzado | [x]      | Mostrado previamente |
-| 4 Aplicación avanzada    | [x]      | Mostrado previamente |
+| Feature toggles          | ✅      |                      |
+| 6 Microservicio avanzado | ✅      | Mostrado previamente |
+| 4 Aplicación avanzada    | ✅      | Mostrado previamente |
 
 
 ## Clockify
