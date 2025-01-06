@@ -174,7 +174,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 
 
 ## Enlace al vídeo
-
+[Enlace al report](https://github.com/FIS2425/docs/blob/main/report.pdf)
 
 ## Imágenes
 
