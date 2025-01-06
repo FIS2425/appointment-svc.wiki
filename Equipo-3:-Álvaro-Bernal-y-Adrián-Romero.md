@@ -154,7 +154,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 
 | Criterio                 | Cumplido | Evidencia            |
 | ------------------------ | -------- | -------------------- |
-| Feature toggles          | ✅      |                      |
+| Feature toggles          | ✅      | [Creación de Staff](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L54-L75)       |
 | 6 Microservicio avanzado | ✅      | Mostrado previamente |
 | 4 Aplicación avanzada    | ✅      | Mostrado previamente |
 
