@@ -185,3 +185,7 @@ El **API REST de Workshifts Service** se utiliza para gestionar turnos de trabaj
 ## Imágenes
 
 ![Screenshot 2025-01-05 at 19 08 25](https://github.com/user-attachments/assets/7b70579f-1a0b-405c-82bc-c567adf04d03)
+![Screenshot 2025-01-08 at 10 37 19](https://github.com/user-attachments/assets/06fa6265-2b6b-4267-b8fc-0d3cb528c636)
+![Screenshot 2025-01-08 at 10 36 14](https://github.com/user-attachments/assets/3a4cf038-e641-4793-8a84-acd8eecaa005)
+![Screenshot 2025-01-08 at 10 39 38](https://github.com/user-attachments/assets/7be8ef7f-5cdf-4715-87de-30d4b8f52fdd)
+
